@@ -25,23 +25,48 @@ summary{cursor:pointer;font-weight:700;padding:13px 8px;border-bottom:1px solid 
 #now{display:block;color:#cefc58;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:0;padding:2px;background:none;min-height:0}
 #close{float:right;margin-left:10px}
 #hint{display:block;margin:1px 0 5px}
-audio,iframe{width:100%;border:none;vertical-align:middle}
-audio{height:44px}iframe{height:170px}
+audio{width:100%;border:none;vertical-align:middle}
+audio{height:44px}
 .tools button{cursor:pointer}
+
+#episodes{display:grid;grid-template-columns:repeat(11,1fr);gap:5px}
+#episodes button{padding:8px 0;font-weight:600;font-size:14px}
+#episodes [aria-pressed=true]{background:#cefc58;color:#101014;border-color:transparent}
+.done:after{content:'✓';font-size:11px}
+#episodeBar{display:flex;align-items:center;justify-content:space-between;margin:10px 0 0;font-size:14px}
+button:disabled{opacity:.38;cursor:default}
+#board .grid{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;align-items:stretch}
+#board .grid:empty{align-items:center}
+#board article{flex:0 0 min(205px,95%);padding:7px 10px;gap:3px}
+#board .meta{display:none}
+#board h3:before{content:'⠿ ';color:#cefc58}
+#board .artist{margin:0;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#board .tools>*{min-height:34px;padding:5px}
+.label small{color:#282830;font-weight:500;font-size:11px;margin:0}
+h3{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#board h3{font-size:15px;padding:4px 0}
+.moving #dock{visibility:hidden}
+.moving article{user-select:none;-webkit-user-select:none}
+#quick{bottom:max(8px,env(safe-area-inset-bottom));filter:drop-shadow(0 3px 12px #000)}
+#quick .over{outline:3px solid white;transform:translateY(-8px)}
+#board .before{box-shadow:inset 4px 0 #cefc58}
+#board .after{box-shadow:inset -4px 0 #cefc58}
+@media(max-width:720px){#episodes{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:721px){#pool .grid{grid-template-columns:repeat(auto-fill,minmax(185px,1fr))}}
 </style>
 <header><div><strong>RAP FOR YOUTH　/　2020</strong><h1>说唱新世代 <em>从夯到拉</em></h1></div><div id="status" aria-live="polite">曲库加载中…</div></header>
 <progress id="meter" value="0"></progress>
 <nav><input type="search" id="q" placeholder="搜歌名或歌手" aria-label="搜歌名或歌手"><button id="save">保存</button><button id="imp">导入</button><button id="exp">导出 JSON</button><button id="png">排名图片</button><button id="reset">清空</button></nav>
 <input hidden type="file" id="file" accept=".json,application/json">
-<p id="msg">点 ▶ 试听直接播放，按住 ⠿ 拖动排序。排名自动保存在本机。</p>
+<p id="msg">点 ▶ 试听直接播放，拖歌名到档位，或拖到底部快捷栏。排名自动保存在本机。</p>
 <section id="board"></section>
 <h2>待评级曲库 <em id="left"></em></h2>
-<p id="info"></p><details><summary>查看 3 首替代版本</summary><div id="missing"></div></details>
-<section id="pool" data-tier="待评级"></section><div id="quick"></div><div hidden id="ghost"></div>
-<aside id="dock" hidden><button id="close">关闭</button><a id="now" target="_blank" rel="noopener"></a><small id="hint" aria-live="polite"></small><audio id="sound" controls preload="none"></audio><div id="embed"></div></aside>
+<nav id="episodes" aria-label="选择期数"></nav><div id="episodeBar"><button id="prev">‹ 上一期</button><span id="remaining"></span><button id="next">下一期 ›</button></div>
+<section id="pool" data-tier="待评级"></section><details><summary>查看 3 首替代版本</summary><div id="missing"></div></details><div id="quick"></div><div hidden id="ghost"></div>
+<aside id="dock" hidden><button id="close">关闭</button><a id="now" target="_blank" rel="noopener"></a><small id="hint" aria-live="polite"></small><audio id="sound" controls preload="none"></audio></aside>
 <script>
 const $=id=>document.getElementById(id), tiers=['夯','顶级','人上人','NPC','拉完了'], pool='待评级',colors=['#ff776b','#ffab66','#ffdb75','#a7deb7','#9bbcff','#eee'],key='rap-tier-v2'
-let songs,byId,rank,closed=new Set(),drag
+let songs,byId,rank,episode=1,drag
 const el=(tag,parent,txt='',cls='')=>{let e=document.createElement(tag);e.textContent=txt;e.className=cls;parent.append(e);return e}
 function decode(obj){
  if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error()
@@ -52,13 +77,17 @@ function decode(obj){
  return rows
 }
 function backup(){return JSON.stringify({version:2,rows:rank})}
-function save(){try{localStorage.setItem(key,backup());$('msg').textContent='已保存到本机 · 拖动 ⠿ 调整顺序，或用下拉框评级。'}catch{$('msg').textContent='本机存储不可用，请导出 JSON 备份。'}}
+function save(){try{localStorage.setItem(key,backup());$('msg').textContent='已保存到本机 · 拖歌名分档，同档可左右滑动。'}catch{$('msg').textContent='本机存储不可用，请导出 JSON 备份。'}}
 function move(id,t,target,after){
  if(id===target)return
+ const anchor=$('episodes').getBoundingClientRect().top
+ if(t===pool)episode=byId.get(id).episode
  rank=rank.map(row=>row.filter(x=>x!==id))
  let row=rank[tiers.indexOf(t)]
  if(row){let i=row.indexOf(target);row.splice(i<0?row.length:i+Number(after),0,id)}
  save();render()
+ if(anchor<innerHeight&&t!==pool)scrollBy(0,$('episodes').getBoundingClientRect().top-anchor)
+ if(row&&!target){let z=document.querySelectorAll('#board .grid')[tiers.indexOf(t)];z.scrollLeft=z.scrollWidth}
 }
 const audio=$('sound'),dock=$('dock')
 let current=null
@@ -70,7 +99,7 @@ function syncButtons(){
 }
 function dismiss(){
  current=null;audio.pause();audio.removeAttribute('src');audio.load()
- $('embed').replaceChildren();dock.hidden=true;document.body.style.paddingBottom='';syncButtons()
+ dock.hidden=true;document.body.style.paddingBottom='';syncButtons()
 }
 function showTrack(s){
  dock.hidden=false
@@ -93,28 +122,29 @@ audio.onpause=()=>{if(current)$('hint').textContent=audio.ended?'试听结束':'
 audio.onended=()=>{$('hint').textContent='试听结束';syncButtons()}
 audio.onwaiting=()=>{if(current)$('hint').textContent='缓冲中…'}
 $('close').onclick=dismiss
-function full(s){
- dismiss();showTrack(s);audio.hidden=true
- $('hint').textContent='点击下方 Audiomack 播放键 · 可用性由平台决定'
- let f=el('iframe',$('embed'));f.title=s.title;f.allow='autoplay; encrypted-media'
- f.src='https://audiomack.com/embed/song/shang-hai-kuan-yu-shu-ma-ke-ji-you-xian-gong-si/'+s.am
- document.body.style.paddingBottom='275px'
-}
 function card(s,z,t){
  let c=el('article',z);c.dataset.id=s.id
  let m=el('div',c,'第'+s.episode+'期 · '+s.stage,'meta');el('b',m,'⠿')
- m.onpointerdown=e=>start(e,s);m.oncontextmenu=e=>e.preventDefault()
- el('h3',c,s.title);el('div',c,s.artist,'artist')
+ c.onpointerdown=e=>{if(!e.target.closest('select,button')&&(e.pointerType==='mouse'||e.target.closest('.meta,h3')))start(e,s)};m.oncontextmenu=e=>e.preventDefault()
+ el('h3',c,s.title+(['5','107','50','123'].includes(s.id)&&t!==pool?' · 第'+s.episode+'期':''));el('div',c,s.artist,'artist')
  let bar=el('div',c,'','tools')
  el('button',bar,'▶ 试听','listen').onclick=()=>preview(s)
- if(s.am)el('button',bar,'长版').onclick=()=>full(s)
  let sel=el('select',bar);sel.setAttribute('aria-label',s.title+' 评级')
  for(let v of [pool,...tiers])sel.add(new Option(v,v))
  sel.value=t;sel.onchange=()=>move(s.id,sel.value)
- el('small',c,s.previewVersion+' · Apple Music 试听')
+ if(s.note)el('small',c,s.previewVersion)
  if(current===s&&!audio.paused)bar.firstChild.textContent='Ⅱ 暂停'
 }
+function choose(ep){
+ episode=ep
+ $('q').value=''
+ render()
+}
+$('prev').onclick=()=>choose(episode-1)
+$('next').onclick=()=>choose(episode+1)
 function render(){
+ const offsets=Array.from(document.querySelectorAll('#board .grid'),z=>z.scrollLeft)
+
  const ids=new Set(rank.flat()),q=$('q').value.trim().toLowerCase(),matches=s=>(s.title+s.artist).toLowerCase().includes(q)
  $('status').textContent='已评 '+ids.size+' / '+songs.length
  $('meter').max=songs.length;$('meter').value=ids.size
@@ -124,29 +154,47 @@ function render(){
  el('div',row,t,'label').style.background=colors[i]
  let z=el('div',row,'','grid')
  rank[i].map(id=>byId.get(id)).filter(matches).forEach(s=>card(s,z,t))
+ z.scrollLeft=offsets[i]||0
+ el('small',row.firstChild,rank[i].length+' 首')
  })
  $('pool').replaceChildren()
  let pending=songs.filter(s=>!ids.has(s.id)&&matches(s));$('left').textContent=pending.length
+ $('episodes').replaceChildren()
  for(let ep=1;ep<=11;ep++){
- let list=pending.filter(s=>s.episode===ep)
- if(q&&!list.length)continue
- let d=el('details',$('pool'));d.open=!!q||!closed.has(ep)
- el('summary',d,'第 '+ep+' 期　·　'+list.length+' 首')
- d.ontoggle=()=>{if(!q&&d.isConnected)d.open?closed.delete(ep):closed.add(ep)}
- let z=el('div',d,'','grid');list.forEach(s=>card(s,z,pool))
+ let count=pending.filter(s=>s.episode===ep).length
+ let b=el('button',$('episodes'),'第'+ep+'期')
+ b.setAttribute('aria-pressed',String(ep===episode&&!q))
+ b.onclick=()=>choose(ep)
+ if(!count&&!q)b.className='done'
  }
+ let list=q?pending:pending.filter(s=>s.episode===episode)
+ $('prev').disabled=!!q||episode===1;$('next').disabled=!!q||episode===11
+ $('remaining').textContent=q?'全季搜索 · '+list.length+' 首':'第'+episode+'期 · 剩 '+list.length+' 首'
+ let z=el('div',$('pool'),'','grid')
+ list.forEach(s=>card(s,z,pool))
+ if(!list.length)el('p',z,q?'没有匹配的待评级歌曲':'这期已评完 ✓')
+ try{localStorage.setItem('rap-episode',episode)}catch{}
 }
 function start(e,s){
  if(drag||e.button!==0)return
  e.preventDefault();e.currentTarget.setPointerCapture(e.pointerId)
- drag={id:s.id,p:e.pointerId,x:e.clientX,y:e.clientY}
- $('ghost').textContent=s.title;$('ghost').hidden=false
+ drag={startX:e.clientX,startY:e.clientY,id:s.id,p:e.pointerId,x:e.clientX,y:e.clientY}
+ $('ghost').textContent=s.title
+}
+function activate(){
+ $('ghost').hidden=false
+ document.body.classList.add('moving')
  ;[...tiers,pool].forEach((t,i)=>{let b=el('div',$('quick'),t);b.dataset.tier=t;b.style.background=colors[i]})
- track(e);scrollDrag()
+ scrollDrag()
 }
 function track(e){
  if(!drag||e.pointerId!==drag.p)return
- drag.x=e.clientX;drag.y=e.clientY;hit()
+ drag.x=e.clientX;drag.y=e.clientY
+ if(!drag.active){
+ if(Math.hypot(drag.x-drag.startX,drag.y-drag.startY)<6)return
+ drag.active=true;activate()
+ }
+ hit()
 }
 function hit(){
  let {x,y}=drag;Object.assign($('ghost').style,{left:Math.min(x,innerWidth-180)+'px',top:y-55+'px'})
@@ -156,15 +204,20 @@ function hit(){
  z?.classList.add('over')
  if(c){let r=c.getBoundingClientRect();drag.after=r.width>c.parentNode.clientWidth*.6?y>r.top+r.height/2:x>r.left+r.width/2;c.classList.add(drag.after?'after':'before')}
 }
-function scrollDrag(){if(!drag)return
- let y=drag.y;if(y<55||y>innerHeight-110&&y<innerHeight-62){scrollBy(0,y<55?-12:12);hit()}
+function scrollDrag(){if(!drag||!drag.active)return
+ let strip=document.elementFromPoint(drag.x,drag.y)?.closest('#board .grid')
+ if(strip){let r=strip.getBoundingClientRect(),dx=drag.x<r.left+34?-10:drag.x>r.right-34?10:0
+ if(dx){strip.scrollLeft+=dx;hit()}}
+ let y=drag.y;if(!document.elementFromPoint(drag.x,y)?.closest("#quick")&&(y<55||y>innerHeight-110&&y<innerHeight-62)){scrollBy(0,y<55?-12:12);hit()}
  requestAnimationFrame(scrollDrag)}
 function finish(e){
  if(!drag||drag.p!==e.pointerId)return
- track(e);let d=drag;drag=null;$('quick').replaceChildren();$('ghost').hidden=true
- if(e.type==='pointerup'&&d.t)move(d.id,d.t,d.target,d.after)
+ if(!drag.active){drag=null;return}
+ track(e);let d=drag;drag=null;document.body.classList.remove('moving');$('quick').replaceChildren();$('ghost').hidden=true
+ if(e.type==='pointerup'&&d.t&&d.id!==d.target)move(d.id,d.t,d.target,d.after)
  else render()
 }
+document.addEventListener('lostpointercapture',finish)
 document.onpointermove=track;document.onpointerup=document.onpointercancel=finish
 function download(blob,name){if(!blob)return alert('生成失败');let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
 function poster(){
@@ -203,7 +256,7 @@ async function init(){
  try{rank=decode(JSON.parse(localStorage.getItem(key)??localStorage.getItem('rap-tier-v1')??'{}'))}
  catch{rank=tiers.map(()=>[]);$('msg').textContent='旧存档无法读取，请先导入备份。'}
  let missing=songs.filter(s=>!s.neteaseId)
- $('info').textContent='点试听直接播放约 30 秒，拖动进度条可回听。长版需再点 Audiomack 播放键。下方标有代听的曲目使用其他版本。'
+ try{let n=Number(localStorage.getItem('rap-episode'));if(Number.isInteger(n)&&n>=1&&n<=11)episode=n}catch{}
  missing.forEach(s=>el('p',$('missing'),'第'+s.episode+'期《'+s.title+'》 · '+s.previewVersion))
  $('q').oninput=render;$('save').onclick=save;$('png').onclick=poster
  $('exp').onclick=()=>download(new Blob([backup()],{type:'application/json'}),'rap-ranking.json')
