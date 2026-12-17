@@ -26,7 +26,7 @@
   "albumUrl": "https://music.163.com/album?id=94711006",
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336156",
-  "audioStatus": "播放权限待核实",
+  "audioStatus": "地区版权受限",
   "fee": 1
  },
  {
@@ -191,7 +191,7 @@
   "albumUrl": "https://music.163.com/album?id=94711006",
   "track": 13,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336184",
-  "audioStatus": "播放权限待核实",
+  "audioStatus": "地区版权受限",
   "fee": 1
  },
  {
@@ -1597,7 +1597,7 @@
   "albumUrl": "https://music.163.com/album?id=97717152",
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350190",
-  "audioStatus": "播放权限待核实",
+  "audioStatus": "地区版权受限",
   "fee": 1
  },
  {
