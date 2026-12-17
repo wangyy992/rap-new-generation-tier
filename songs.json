@@ -12,7 +12,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336196",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/ec/89/76ec8929-5f4a-0381-bbd8-8d248112ef7b/mzaf_7641609073833389057.plus.aac.p.m4a",
+  "appleId": 1864078179,
+  "previewVersion": "第1期 Live",
+  "am": "new-generation-zhu-ti-qu-xian-chang"
  },
  {
   "id": "14",
@@ -27,7 +31,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336156",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/1d/f9/401df927-3c3a-02a2-0959-f98684113a0a/mzaf_11971232907843165657.plus.aac.p.m4a",
+  "appleId": 1864078180,
+  "previewVersion": "第1期 Live",
+  "am": "ni-guang-xian-chang"
  },
  {
   "id": "10",
@@ -42,7 +50,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336156",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/30/de/7730de8b-4514-cc5f-3a70-0122b9019ce5/mzaf_5379669202961900896.plus.aac.p.m4a",
+  "appleId": 1864078181,
+  "previewVersion": "第1期 Live",
+  "am": "jiang-jun-xian-chang"
  },
  {
   "id": "1",
@@ -57,7 +69,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336156",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/92/80/72928014-01b8-9053-677c-46192711ab04/mzaf_14262886613493909438.plus.aac.p.m4a",
+  "appleId": 1864078182,
+  "previewVersion": "第1期 Live",
+  "am": "hai-an-xian-chang"
  },
  {
   "id": "2",
@@ -72,7 +88,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336156",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/53/e2/5853e27b-5d6d-d74e-3772-5bf0a927140e/mzaf_1198976018702451165.plus.aac.p.m4a",
+  "appleId": 1864078183,
+  "previewVersion": "第1期 Live",
+  "am": "xia-shan-xian-chang"
  },
  {
   "id": "9",
@@ -87,7 +107,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336169",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a8/87/b4a8874a-9da3-61ac-48ea-87313c08333c/mzaf_14311060410743860864.plus.aac.p.m4a",
+  "appleId": 1864078184,
+  "previewVersion": "第1期 Live",
+  "am": "xiao-tu-zi-guai-guai-xian-chang"
  },
  {
   "id": "8",
@@ -102,7 +126,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336168",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/f9/f7/d3f9f7a6-9f9f-d630-3f41-aa2d27612ec3/mzaf_7445337020084658302.plus.aac.p.m4a",
+  "appleId": 1864078185,
+  "previewVersion": "第1期 Live",
+  "am": "er-li-xian-chang"
  },
  {
   "id": "13",
@@ -117,7 +145,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336170",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/71/39/3c7139c0-3e96-7c24-7584-e958ce0b3fb8/mzaf_10574242733083849806.plus.aac.p.m4a",
+  "appleId": 1864078186,
+  "previewVersion": "第1期 Live",
+  "am": "ta-he-ta-he-ta-xian-chang"
  },
  {
   "id": "4",
@@ -132,7 +164,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336174",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/99/cc/8399cc1c-f0bb-e747-bf73-d62a50cdfd12/mzaf_6461840383037146455.plus.aac.p.m4a",
+  "appleId": 1864078457,
+  "previewVersion": "第1期 Live",
+  "am": "love-paradise-xian-chang"
  },
  {
   "id": "12",
@@ -147,7 +183,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336172",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/ab/05/beab05e5-fe38-5810-b198-b70cd7107b53/mzaf_17860982531573185435.plus.aac.p.m4a",
+  "appleId": 1864078458,
+  "previewVersion": "第1期 Live",
+  "am": "yu-ye-jing-hun-xian-chang"
  },
  {
   "id": "3",
@@ -162,7 +202,11 @@
   "track": 11,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336171",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/5d/4c/235d4ccb-1764-57d9-5935-f55f26aa3d40/mzaf_18353170559931228562.plus.aac.p.m4a",
+  "appleId": 1864078459,
+  "previewVersion": "第1期 Live",
+  "am": "ao-li-ao-shao-nian-xian-chang"
  },
  {
   "id": "7",
@@ -177,7 +221,11 @@
   "track": 12,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336184",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/9f/d5/899fd586-1ba5-c862-d497-2ff4178f4c6e/mzaf_7239160838383607116.plus.aac.p.m4a",
+  "appleId": 1864078460,
+  "previewVersion": "第1期 Live",
+  "am": "lan-duo-freestyle-xian-chang"
  },
  {
   "id": "11",
@@ -192,7 +240,11 @@
   "track": 13,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336184",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/89/ba/7e89ba5d-7a30-3fbc-6ac9-cc9eb579fb1a/mzaf_9252939536529449249.plus.aac.p.m4a",
+  "appleId": 1864078461,
+  "previewVersion": "第1期 Live",
+  "am": "subs-freestyle-xian-chang"
  },
  {
   "id": "15",
@@ -207,7 +259,11 @@
   "track": 14,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336175",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/82/84/c08284fe-30da-fd9b-e972-021029f9be43/mzaf_16090728072318813280.plus.aac.p.m4a",
+  "appleId": 1864078462,
+  "previewVersion": "第1期 Live",
+  "am": "hua-xian-chang"
  },
  {
   "id": "6",
@@ -222,7 +278,11 @@
   "track": 15,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336173",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/85/6b/96856b23-d03e-592e-cf65-710020afeba6/mzaf_2515438147145448284.plus.aac.p.m4a",
+  "appleId": 1864124483,
+  "previewVersion": "第1期 Live",
+  "am": "kmn-xian-chang"
  },
  {
   "id": "122",
@@ -237,7 +297,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336673",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a1/6b/74a16bb8-e089-08be-1359-4f8b9c2686a4/mzaf_18312751515735172818.plus.aac.p.m4a",
+  "appleId": 1864124568,
+  "previewVersion": "第2期 Live",
+  "am": "jiao-ba-ba-live"
  },
  {
   "id": "16",
@@ -252,7 +316,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336676",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/fc/ed/54fced14-1f09-6825-216d-ac9f801692cf/mzaf_9573997417552930604.plus.aac.p.m4a",
+  "appleId": 1864124570,
+  "previewVersion": "第2期 Live",
+  "am": "real-lifelive"
  },
  {
   "id": "17",
@@ -267,7 +335,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336674",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/c6/fc/9ac6fcdf-143d-8b81-98ee-8fdae15bd651/mzaf_2977219647212396126.plus.aac.p.m4a",
+  "appleId": 1864124571,
+  "previewVersion": "第2期 Live",
+  "am": "lai-zi-shi-jie-de-e-yi-live"
  },
  {
   "id": "18",
@@ -282,7 +354,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep336675",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/01/44/4f01447d-0caf-c3fe-2a36-59cdc9a862b0/mzaf_14278746589163361748.plus.aac.p.m4a",
+  "appleId": 1864124573,
+  "previewVersion": "第2期 Live",
+  "am": "jiu-suan-ni-huo-zai-er-ci-yuan-live"
  },
  {
   "id": "123",
@@ -295,7 +371,10 @@
   "neteaseId": null,
   "neteaseUrl": null,
   "audioStatus": "待核实",
-  "note": "第 5 期有同名 Live，未确认是同一次演出。"
+  "note": "第 5 期有同名 Live，未确认是同一次演出。",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/12/9a/e4129a34-6cb8-94c3-53c3-f1f514287beb/mzaf_12365590705842405115.plus.aac.p.m4a",
+  "appleId": 1864084593,
+  "previewVersion": "Rich Brian · 第5期现场代听"
  },
  {
   "id": "19",
@@ -310,7 +389,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337747",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/ec/e2/87ece26f-76ab-685e-76d8-48a55eafd130/mzaf_8875000403865006538.plus.aac.p.m4a",
+  "appleId": 1864078655,
+  "previewVersion": "第3期 Live",
+  "am": "you-ge-ba-wang-xian-chang"
  },
  {
   "id": "20",
@@ -325,7 +408,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337748",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/e3/27/c1e3275f-f415-dfcc-d286-7f1cf979cf33/mzaf_3733890668938787502.plus.aac.p.m4a",
+  "appleId": 1864078656,
+  "previewVersion": "第3期 Live",
+  "am": "ru-guo-mei-you-ni2020-xian-chang"
  },
  {
   "id": "21",
@@ -340,7 +427,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337750",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/f0/63/35f063c1-8dd7-b5bc-a5d8-6cb24ca62f33/mzaf_17393936299370943170.plus.aac.p.m4a",
+  "appleId": 1864078657,
+  "previewVersion": "第3期 Live",
+  "am": "lian-ai-de-ma-fan-xian-chang"
  },
  {
   "id": "22",
@@ -355,7 +446,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337752",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/1a/53/fe1a5351-758b-3e42-f750-955a05654a9e/mzaf_11944944280535990624.plus.aac.p.m4a",
+  "appleId": 1864078658,
+  "previewVersion": "第3期 Live",
+  "am": "fei-niao-xian-chang"
  },
  {
   "id": "23",
@@ -370,7 +465,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337749",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/49/aa/7249aa02-36f5-e9af-3a4f-f00df269e0df/mzaf_10568525965731850258.plus.aac.p.m4a",
+  "appleId": 1864078660,
+  "previewVersion": "第3期 Live",
+  "am": "ren-jian-pu-tong-zhi-nan-xian-chang"
  },
  {
   "id": "24",
@@ -385,7 +484,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337753",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/50/98/f1509891-6605-7988-f662-2301d9b38855/mzaf_5426502785502905406.plus.aac.p.m4a",
+  "appleId": 1864078661,
+  "previewVersion": "第3期 Live",
+  "am": "we-we-xian-chang"
  },
  {
   "id": "25",
@@ -400,7 +503,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337751",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/b0/d2/eeb0d2dc-dc8a-f37e-e19e-7c32b2914c58/mzaf_15838433397281512935.plus.aac.p.m4a",
+  "appleId": 1864078662,
+  "previewVersion": "第3期 Live",
+  "am": "lan-gou-dai-xian-chang"
  },
  {
   "id": "26",
@@ -415,7 +522,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337754",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/25/03/142503f2-3eeb-b005-8b27-db20b1b44219/mzaf_14331885027807849275.plus.aac.p.m4a",
+  "appleId": 1864078663,
+  "previewVersion": "第3期 Live",
+  "am": "hey-u-xian-chang"
  },
  {
   "id": "27",
@@ -430,7 +541,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep337745",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/72/77/427277a8-f786-2d7b-f0b3-24e2fcb8425b/mzaf_4022485511315388535.plus.aac.p.m4a",
+  "appleId": 1864078664,
+  "previewVersion": "第3期 Live",
+  "am": "peng-ji-xian-chang"
  },
  {
   "id": "28",
@@ -445,7 +560,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339573",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/77/62/52776268-d798-cf65-b806-665fda508743/mzaf_7657125415980069817.plus.aac.p.m4a",
+  "appleId": 1864078692,
+  "previewVersion": "第4期 Live",
+  "am": "ao-zao-xing-xian-chang"
  },
  {
   "id": "29",
@@ -460,7 +579,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339574",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/9f/4e/c19f4e08-6edb-7b4d-06e3-d7e47816dd85/mzaf_12243510285233280478.plus.aac.p.m4a",
+  "appleId": 1864078694,
+  "previewVersion": "第4期 Live",
+  "am": "fan-kang-xian-chang"
  },
  {
   "id": "30",
@@ -475,7 +598,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339578",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ba/4c/3aba4c73-59be-af74-661f-b283c660c32c/mzaf_14329443823377462304.plus.aac.p.m4a",
+  "appleId": 1864078696,
+  "previewVersion": "第4期 Live",
+  "am": "ni-wen-wo-yi-nian-si-ji-na-ge-zui-gu-du-xian-chang"
  },
  {
   "id": "31",
@@ -490,7 +617,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339575",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/3d/b1/723db197-e346-3522-e95b-5ee58a301de9/mzaf_12262507975177723742.plus.aac.p.m4a",
+  "appleId": 1864078697,
+  "previewVersion": "第4期 Live",
+  "am": "zuo-ge-ya-ba-xian-chang"
  },
  {
   "id": "32",
@@ -505,7 +636,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339577",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/af/b4/adafb41d-537a-5821-f3c0-fc07e634c8f5/mzaf_14825904060536564501.plus.aac.p.m4a",
+  "appleId": 1864078848,
+  "previewVersion": "第4期 Live",
+  "am": "peace-love-xian-chang"
  },
  {
   "id": "33",
@@ -520,7 +655,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339583",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/fa/6e/d5fa6e18-d624-ca0e-b511-74e3c8d25ed7/mzaf_18426403024045682717.plus.aac.p.m4a",
+  "appleId": 1864078849,
+  "previewVersion": "第4期 Live",
+  "am": "zao-dian-zao-dian-xian-chang"
  },
  {
   "id": "34",
@@ -535,7 +674,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339582",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/1f/38/0b1f389c-12d7-c75c-22b2-b7c8ba4f1572/mzaf_17925828631200044980.plus.aac.p.m4a",
+  "appleId": 1864078850,
+  "previewVersion": "第4期 Live",
+  "am": "qi-wu-de-ka-xi-mo-duo-xian-chang"
  },
  {
   "id": "35",
@@ -550,7 +693,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339581",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/31/21/f7312179-c158-4cc9-14ca-4805a5a06b30/mzaf_953699991072674045.plus.aac.p.m4a",
+  "appleId": 1864078851,
+  "previewVersion": "第4期 Live",
+  "am": "ba-nao-zhong-guan-le-xian-chang"
  },
  {
   "id": "36",
@@ -565,7 +712,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339576",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/29/cd/9b29cdca-1317-5668-d26b-efecfff26dc6/mzaf_1825269376119875687.plus.aac.p.m4a",
+  "appleId": 1864078852,
+  "previewVersion": "第4期 Live",
+  "am": "we-gonna-be-alright-xian-chang"
  },
  {
   "id": "37",
@@ -580,7 +731,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep339579",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/9a/2a/439a2a1e-76c5-64b3-dfec-b999deae49d1/mzaf_3773891248604829964.plus.aac.p.m4a",
+  "appleId": 1864078853,
+  "previewVersion": "第4期 Live",
+  "am": "yi-kuai-jiao-bu-xian-chang"
  },
  {
   "id": "38",
@@ -595,7 +750,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340807",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/6e/ee/cb6eeef0-51a7-e88c-7b41-56fcf30dcfb6/mzaf_9486858233801586897.plus.aac.p.m4a",
+  "appleId": 1864084435,
+  "previewVersion": "第5期 Live",
+  "am": "hou-zi-xian-chang-1"
  },
  {
   "id": "39",
@@ -610,7 +769,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340808",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/b7/4c/0ab74c75-d64a-89ae-ba56-093d33478c10/mzaf_13042655180075125873.plus.aac.p.m4a",
+  "appleId": 1864084436,
+  "previewVersion": "第5期 Live",
+  "am": "yu-zhong-bu-tong-xian-chang"
  },
  {
   "id": "40",
@@ -625,7 +788,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340810",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/cd/52/1dcd52a6-e62e-d3b4-7852-91858ed8cd51/mzaf_14639147096443194834.plus.aac.p.m4a",
+  "appleId": 1864084437,
+  "previewVersion": "第5期 Live",
+  "am": "tuo-yan-zheng-xian-chang"
  },
  {
   "id": "41",
@@ -640,7 +807,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340811",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/2d/5a/112d5a0b-9574-3b29-6974-da25652a02c5/mzaf_6378073250690970791.plus.aac.p.m4a",
+  "appleId": 1864084438,
+  "previewVersion": "第5期 Live",
+  "am": "not-my-wrong-xian-chang"
  },
  {
   "id": "42",
@@ -655,7 +826,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340812",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/30/f7/6830f721-29ed-3b70-4083-6522aa5d7458/mzaf_9445738457297535476.plus.aac.p.m4a",
+  "appleId": 1864084580,
+  "previewVersion": "第5期 Live",
+  "am": "fang-si-ai-xian-chang"
  },
  {
   "id": "43",
@@ -670,7 +845,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340813",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/24/0f/6f240f0d-84c6-940a-0021-420252f44dc3/mzaf_10204641633995848566.plus.aac.p.m4a",
+  "appleId": 1864084581,
+  "previewVersion": "第5期 Live",
+  "am": "old-mountain-road-xian-chang"
  },
  {
   "id": "44",
@@ -685,7 +864,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340814",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/04/d3/1504d3fc-81e5-e084-77cc-233898a9671d/mzaf_5767055864646325752.plus.aac.p.m4a",
+  "appleId": 1864084582,
+  "previewVersion": "第5期 Live",
+  "am": "na-yi-shou-ge-xian-chang"
  },
  {
   "id": "45",
@@ -700,7 +883,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340815",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/07/be/ea07be68-f3a9-117a-5f85-9ce95b5e8533/mzaf_13856388401594298778.plus.aac.p.m4a",
+  "appleId": 1864084584,
+  "previewVersion": "第5期 Live",
+  "am": "fan-lu-xian-chang"
  },
  {
   "id": "46",
@@ -715,7 +902,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340816",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/6a/a1/a96aa1e8-3eed-fcf3-fc8b-8510431ff9ad/mzaf_17859043429280579214.plus.aac.p.m4a",
+  "appleId": 1864084587,
+  "previewVersion": "第5期 Live",
+  "am": "go-psycho-xian-chang"
  },
  {
   "id": "47",
@@ -730,7 +921,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340817",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/c1/b3/fdc1b3f8-2e02-699e-2bd0-d78e26a08c6a/mzaf_5035008568704120489.plus.aac.p.m4a",
+  "appleId": 1864084589,
+  "previewVersion": "第5期 Live",
+  "am": "wo-bu-xiang-si-zai20sui-xian-chang"
  },
  {
   "id": "48",
@@ -745,7 +940,11 @@
   "track": 11,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340818",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/17/53/881753de-0669-600c-1c8c-172030b3e9f5/mzaf_10782452901953790241.plus.aac.p.m4a",
+  "appleId": 1864084591,
+  "previewVersion": "第5期 Live",
+  "am": "huai-ge-gefreestyle-xian-chang"
  },
  {
   "id": "49",
@@ -760,7 +959,11 @@
   "track": 12,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340819",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/9e/63/f39e6361-8f45-d7a1-a9d8-39d088d0703b/mzaf_6849373757116137527.plus.aac.p.m4a",
+  "appleId": 1864084592,
+  "previewVersion": "第5期 Live",
+  "am": "mirror-xian-chang"
  },
  {
   "id": "50",
@@ -775,7 +978,11 @@
   "track": 13,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep340809",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/12/9a/e4129a34-6cb8-94c3-53c3-f1f514287beb/mzaf_12365590705842405115.plus.aac.p.m4a",
+  "appleId": 1864084593,
+  "previewVersion": "第5期 Live",
+  "am": "love-in-my-pocket-xian-chang"
  },
  {
   "id": "51",
@@ -790,7 +997,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342640",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/41/ac/f041aceb-494e-78ee-94fe-f27839a1a6b9/mzaf_16160659819707839263.plus.aac.p.m4a",
+  "appleId": 1864078820,
+  "previewVersion": "第6期 Live",
+  "am": "hometown-xian-chang"
  },
  {
   "id": "52",
@@ -805,7 +1016,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342629",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/a2/a2/fda2a2c2-82fb-9e43-8051-427dd4471cd1/mzaf_12823441575809277255.plus.aac.p.m4a",
+  "appleId": 1864078822,
+  "previewVersion": "第6期 Live",
+  "am": "lao-liu-xian-chang"
  },
  {
   "id": "53",
@@ -820,7 +1035,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342631",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/44/c3/0b44c3da-b67f-0a9c-8c5a-f98a80604883/mzaf_5791212394560387310.plus.aac.p.m4a",
+  "appleId": 1864078823,
+  "previewVersion": "第6期 Live",
+  "am": "wei-jie-lai-dian-xian-chang"
  },
  {
   "id": "54",
@@ -835,7 +1054,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342630",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/b0/6d/fcb06d60-e68f-d673-4fb3-bb917d9966bc/mzaf_2900360813747339511.plus.aac.p.m4a",
+  "appleId": 1864078825,
+  "previewVersion": "第6期 Live",
+  "am": "shan-cheng-nan-ren-xian-chang"
  },
  {
   "id": "55",
@@ -850,7 +1073,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342632",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/9d/65/849d6520-0173-bc76-641b-26e55f10e11b/mzaf_15345931788066112497.plus.aac.p.m4a",
+  "appleId": 1864078826,
+  "previewVersion": "第6期 Live",
+  "am": "lu-bang-san-shi-xian-chang"
  },
  {
   "id": "56",
@@ -865,7 +1092,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342633",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/38/fb/4538fb06-ef54-99c7-2643-80b8dcc8c4ed/mzaf_7109805016835203500.plus.aac.p.m4a",
+  "appleId": 1864078828,
+  "previewVersion": "第6期 Live",
+  "am": "er-shi-nian-zhi-hou-ge-xian-chang"
  },
  {
   "id": "57",
@@ -880,7 +1111,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342648",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/0e/42/2a0e42bd-a6dd-c979-d3b8-469f0d1b68fe/mzaf_12466084989127215626.plus.aac.p.m4a",
+  "appleId": 1864078831,
+  "previewVersion": "第6期 Live",
+  "am": "di-yi-xian-chang"
  },
  {
   "id": "58",
@@ -895,7 +1130,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342650",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/85/57/b185577c-78c6-8fa0-f193-f15afead403b/mzaf_15306418706739280679.plus.aac.p.m4a",
+  "appleId": 1864078832,
+  "previewVersion": "第6期 Live",
+  "am": "mom-pray-for-me-xian-chang"
  },
  {
   "id": "59",
@@ -910,7 +1149,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342653",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/81/2a/a9812a5c-5c54-dad8-ed6a-1945de31b771/mzaf_18277452717172723456.plus.aac.p.m4a",
+  "appleId": 1864078834,
+  "previewVersion": "第6期 Live",
+  "am": "kai-se-lin-xian-chang"
  },
  {
   "id": "60",
@@ -925,7 +1168,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342654",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/5d/3c/7e5d3cf3-c6dd-5115-ecfe-4807d00dca68/mzaf_15215966174042333583.plus.aac.p.m4a",
+  "appleId": 1864078838,
+  "previewVersion": "第6期 Live",
+  "am": "ding-ding-mao-er-xian-chang"
  },
  {
   "id": "61",
@@ -940,7 +1187,11 @@
   "track": 11,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342656",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/d6/ee/2dd6ee6c-9835-dd93-338a-077a7df0998f/mzaf_17387560672745904170.plus.aac.p.m4a",
+  "appleId": 1864078842,
+  "previewVersion": "第6期 Live",
+  "am": "feng-xian-chang"
  },
  {
   "id": "62",
@@ -955,7 +1206,11 @@
   "track": 12,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep342657",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/10/06/6e100661-c073-4f92-285f-7a94dc82f98d/mzaf_8287521571514266326.plus.aac.p.m4a",
+  "appleId": 1864078843,
+  "previewVersion": "第6期 Live",
+  "am": "harbour-xian-chang"
  },
  {
   "id": "124",
@@ -968,7 +1223,10 @@
   "neteaseId": null,
   "neteaseUrl": null,
   "audioStatus": "待核实",
-  "note": "节目现场片段，未找到对应三人合唱单曲。"
+  "note": "节目现场片段，未找到对应三人合唱单曲。",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/43/15/32431500-f5f1-5296-3004-a197879a17fd/mzaf_16655016896821334266.plus.aac.p.m4a",
+  "appleId": 1722083721,
+  "previewVersion": "Beyond · 原唱代听，非节目版"
  },
  {
   "id": "63",
@@ -983,7 +1241,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343218",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/4b/95/e34b95dd-1e4f-361d-bf97-8e91a94999e9/mzaf_3305283069919444720.plus.aac.p.m4a",
+  "appleId": 1864078947,
+  "previewVersion": "第7期 Live",
+  "am": "zhang-dou-jian-xian-chang"
  },
  {
   "id": "64",
@@ -998,7 +1260,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343226",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/1c/41/de1c4147-24f2-dcca-062c-922974414b94/mzaf_107038546170476025.plus.aac.p.m4a",
+  "appleId": 1864078948,
+  "previewVersion": "第7期 Live",
+  "am": "tian-xuan-zhi-nu-xian-chang"
  },
  {
   "id": "65",
@@ -1013,7 +1279,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343215",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/ca/61/5cca6108-dc8f-046c-d4bc-c3917c2d5201/mzaf_15557368817098523402.plus.aac.p.m4a",
+  "appleId": 1864078949,
+  "previewVersion": "第7期 Live",
+  "am": "li-zi-men-xian-chang"
  },
  {
   "id": "66",
@@ -1028,7 +1298,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343217",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/b5/3f/7cb53f43-b55f-d161-8876-e1d08ea3c7a8/mzaf_2589735484278179063.plus.aac.p.m4a",
+  "appleId": 1864078950,
+  "previewVersion": "第7期 Live",
+  "am": "tao-li-zhe-ge-xing-qiu-xian-chang"
  },
  {
   "id": "67",
@@ -1043,7 +1317,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343214",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/d2/a7/b2d2a777-b439-e100-c1fa-0f993d66ca96/mzaf_17971336240466369299.plus.aac.p.m4a",
+  "appleId": 1864078951,
+  "previewVersion": "第7期 Live",
+  "am": "halo-xian-chang"
  },
  {
   "id": "68",
@@ -1058,7 +1336,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343221",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/41/49/5441495b-d148-5386-f4ca-863c347d1c27/mzaf_16496411222310291.plus.aac.p.m4a",
+  "appleId": 1864078952,
+  "previewVersion": "第7期 Live",
+  "am": "get-the-power-xian-chang"
  },
  {
   "id": "69",
@@ -1073,7 +1355,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343216",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/4b/7b/fc4b7b3a-baea-3250-9900-cdd88123b997/mzaf_9997450273622400982.plus.aac.p.m4a",
+  "appleId": 1864078953,
+  "previewVersion": "第7期 Live",
+  "am": "wolf-gang-xian-chang"
  },
  {
   "id": "70",
@@ -1088,7 +1374,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343219",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/a0/7e/bea07e6e-70a3-a3c2-8502-5a7d5d70b157/mzaf_17395362874260337137.plus.aac.p.m4a",
+  "appleId": 1864078954,
+  "previewVersion": "第7期 Live",
+  "am": "xie-gei-shuo-chang-xin-shi-dai-can-sai-xuan-shou-de-yi-feng-tiao-zhan-shu-x"
  },
  {
   "id": "71",
@@ -1103,7 +1393,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343220",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/b7/ee/86b7eefc-e782-a316-8433-395c7929321a/mzaf_3840137184186075380.plus.aac.p.m4a",
+  "appleId": 1864078955,
+  "previewVersion": "第7期 Live",
+  "am": "lonely-lie-xian-chang"
  },
  {
   "id": "72",
@@ -1118,7 +1412,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep343222",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/c6/03/c4c603df-c49c-388b-0d25-1280ec5b1920/mzaf_2109730248725236621.plus.aac.p.m4a",
+  "appleId": 1864078960,
+  "previewVersion": "第7期 Live",
+  "am": "sheng-jilevel-up-xian-chang"
  },
  {
   "id": "73",
@@ -1133,7 +1431,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347153",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/f2/db/f3f2db67-4320-8cd7-7276-e64c16094a7f/mzaf_3222381044411207747.plus.aac.p.m4a",
+  "appleId": 1864124061,
+  "previewVersion": "第8期 Live",
+  "am": "i-can-find-love-xian-chang"
  },
  {
   "id": "74",
@@ -1148,7 +1450,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347154",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/77/98/69779881-08c6-2c45-f7c0-a8541bd8a6ea/mzaf_16120142102295200518.plus.aac.p.m4a",
+  "appleId": 1864124062,
+  "previewVersion": "第8期 Live",
+  "am": "tension-xian-chang"
  },
  {
   "id": "75",
@@ -1163,7 +1469,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347155",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/74/13/c5741363-9fdd-6e57-81a3-42f10b2b1c7d/mzaf_8027590832125236977.plus.aac.p.m4a",
+  "appleId": 1864124063,
+  "previewVersion": "第8期 Live",
+  "am": "fei-ye-xian-chang"
  },
  {
   "id": "76",
@@ -1178,7 +1488,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347157",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/99/e6/c499e620-37de-9cde-5e73-075f3f803e97/mzaf_16479390395648209148.plus.aac.p.m4a",
+  "appleId": 1864124065,
+  "previewVersion": "第8期 Live",
+  "am": "cheng-ming-xian-chang"
  },
  {
   "id": "77",
@@ -1193,7 +1507,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347158",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/61/03/49610368-f88f-d778-56fe-619c08e122f4/mzaf_12619681658757650981.plus.aac.p.m4a",
+  "appleId": 1864124067,
+  "previewVersion": "第8期 Live",
+  "am": "jia-ru-wo-hai-you-san-tian-sheng-ming-xian-chang"
  },
  {
   "id": "78",
@@ -1208,7 +1526,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347159",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/26/30/cd2630fc-1448-7b86-a69b-9926b7a8b783/mzaf_15847910407131068965.plus.aac.p.m4a",
+  "appleId": 1864124069,
+  "previewVersion": "第8期 Live",
+  "am": "we-can-be-chilling-xian-chang"
  },
  {
   "id": "80",
@@ -1223,7 +1545,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347161",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/8b/bf/938bbfe0-feb3-6e23-2248-5b2208b1ee3e/mzaf_6777948507588475022.plus.aac.p.m4a",
+  "appleId": 1864124071,
+  "previewVersion": "第8期 Live",
+  "am": "dang-ta-xiao-shi-de-na-tian-xian-chang"
  },
  {
   "id": "79",
@@ -1238,7 +1564,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep347160",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/21/a5/1b21a590-3135-ebab-f404-dc6ff63aef9b/mzaf_642299491865191463.plus.aac.p.m4a",
+  "appleId": 1864124072,
+  "previewVersion": "第8期 Live",
+  "am": "he-wo-yi-yang-xian-chang"
  },
  {
   "id": "81",
@@ -1253,7 +1583,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350161",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/7e/5e/fc7e5e11-e0e2-5f45-b973-2527d9c73e93/mzaf_9072172287924306254.plus.aac.p.m4a",
+  "appleId": 1864083531,
+  "previewVersion": "第9期 Live",
+  "am": "cheng-gong-de-bu-lu-si-yi-ye-xian-chang"
  },
  {
   "id": "82",
@@ -1268,7 +1602,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350151",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/fd/e3/dcfde39b-3507-a0c0-4dc3-eec124508a13/mzaf_9224689634165218611.plus.aac.p.m4a",
+  "appleId": 1864083532,
+  "previewVersion": "第9期 Live",
+  "am": "nian-shao-de-ni-ke-ceng-xiang-guo-xian-chang"
  },
  {
   "id": "83",
@@ -1283,7 +1621,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350152",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/4d/9c/084d9cfc-e8a3-f26f-4016-fc58cfcfac11/mzaf_6068779085561180306.plus.aac.p.m4a",
+  "appleId": 1864083533,
+  "previewVersion": "第9期 Live",
+  "am": "jiao-dai-xian-chang"
  },
  {
   "id": "84",
@@ -1298,7 +1640,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350153",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/89/fc/2289fc9f-fb63-917f-82e6-151a6b4215ea/mzaf_8366885949324430547.plus.aac.p.m4a",
+  "appleId": 1864083535,
+  "previewVersion": "第9期 Live",
+  "am": "kuai-ma-jia-bian-xian-chang"
  },
  {
   "id": "85",
@@ -1313,7 +1659,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350154",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/6c/c3/9f6cc38e-96f6-bbea-4782-124ca42b0e8b/mzaf_2355008145961791699.plus.aac.p.m4a",
+  "appleId": 1864083536,
+  "previewVersion": "第9期 Live",
+  "am": "zai-lu-shang-xian-chang"
  },
  {
   "id": "86",
@@ -1328,7 +1678,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350155",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/2f/0d/722f0d46-d168-217f-cc2e-65c7e102c842/mzaf_3167863416050232867.plus.aac.p.m4a",
+  "appleId": 1864083538,
+  "previewVersion": "第9期 Live",
+  "am": "san-tian-ke-jian-xian-chang"
  },
  {
   "id": "87",
@@ -1343,7 +1697,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350147",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/54/c3/8054c38b-9728-c428-bf18-5a7a37730443/mzaf_8757045259325377538.plus.aac.p.m4a",
+  "appleId": 1864083539,
+  "previewVersion": "第9期 Live",
+  "am": "zui-hou-de-wan-an-xian-chang"
  },
  {
   "id": "88",
@@ -1358,7 +1716,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350148",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/90/50/64905079-7a1d-cc8f-13b7-e648f4eb7f7e/mzaf_3329975728903004444.plus.aac.p.m4a",
+  "appleId": 1864083541,
+  "previewVersion": "第9期 Live",
+  "am": "na-qi-wo-fu-xian-chang"
  },
  {
   "id": "89",
@@ -1373,7 +1735,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350162",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/95/f0/8495f04d-50c6-7072-317c-033be3993c3b/mzaf_11083862493408600782.plus.aac.p.m4a",
+  "appleId": 1864083542,
+  "previewVersion": "第9期 Live",
+  "am": "wo-shi-wo-zui-hou-de-mu-ji-zhe-xian-chang"
  },
  {
   "id": "90",
@@ -1388,7 +1754,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350150",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/19/83/121983c6-a14e-d077-638d-16ae457a0dc6/mzaf_13012335290590200252.plus.aac.p.m4a",
+  "appleId": 1864083545,
+  "previewVersion": "第9期 Live",
+  "am": "love-yours-xian-chang"
  },
  {
   "id": "91",
@@ -1403,7 +1773,11 @@
   "track": 11,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350149",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/f7/e0/94f7e058-2bd4-3e26-6145-def58749e85a/mzaf_16960083765596367386.plus.aac.p.m4a",
+  "appleId": 1864083548,
+  "previewVersion": "第9期 Live",
+  "am": "yi-lao-mai-lao-xian-chang"
  },
  {
   "id": "92",
@@ -1418,7 +1792,11 @@
   "track": 12,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350146",
   "audioStatus": "地区版权受限",
-  "fee": 0
+  "fee": 0,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/05/c0/5505c0c3-e210-20cf-e1bd-4a8c15e6989f/mzaf_11813272134207085996.plus.aac.p.m4a",
+  "appleId": 1864083550,
+  "previewVersion": "第9期 Live",
+  "am": "shu-yuan-lai-xin-xian-chang"
  },
  {
   "id": "93",
@@ -1433,7 +1811,11 @@
   "track": 13,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350156",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/76/89/c3768953-81c3-ae3d-4846-926336e0d1e5/mzaf_337947268439634583.plus.aac.p.m4a",
+  "appleId": 1864083612,
+  "previewVersion": "第9期 Live",
+  "am": "love-me-love-me-xian-chang"
  },
  {
   "id": "94",
@@ -1448,7 +1830,11 @@
   "track": 14,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350157",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/a4/ac/64a4ac9c-288a-3092-e845-ddb739e6b939/mzaf_13490243467896637571.plus.aac.p.m4a",
+  "appleId": 1864083613,
+  "previewVersion": "第9期 Live",
+  "am": "superfly-producer-life-xian-chang"
  },
  {
   "id": "95",
@@ -1463,7 +1849,11 @@
   "track": 15,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350158",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/5b/bc/e75bbce8-0f99-eeb1-dedc-0392c2244bd6/mzaf_11189899375955546879.plus.aac.p.m4a",
+  "appleId": 1864083618,
+  "previewVersion": "第9期 Live",
+  "am": "ya-zhou-xiao-zi-xian-chang"
  },
  {
   "id": "96",
@@ -1478,7 +1868,11 @@
   "track": 16,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350159",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/2b/85/8d2b852e-b018-1d9f-cc19-cdb01f191b62/mzaf_9173881029522666661.plus.aac.p.m4a",
+  "appleId": 1864083619,
+  "previewVersion": "第9期 Live",
+  "am": "gui-lu-ren-sheng-xian-chang"
  },
  {
   "id": "97",
@@ -1493,7 +1887,11 @@
   "track": 17,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350160",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/f2/2c/42f22c51-7530-9606-f7e1-9e95883c6a0b/mzaf_15708132813808988277.plus.aac.p.m4a",
+  "appleId": 1864083620,
+  "previewVersion": "第9期 Live",
+  "am": "ting-dao-le-ma-xian-chang"
  },
  {
   "id": "98",
@@ -1508,7 +1906,11 @@
   "track": 18,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350163",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/1e/6f/c71e6fae-73e4-f594-e5b9-a4a6f1d19d1e/mzaf_11199722897687062349.plus.aac.p.m4a",
+  "appleId": 1864083622,
+  "previewVersion": "第9期 Live",
+  "am": "deng-ni-zhang-da-xian-chang"
  },
  {
   "id": "99",
@@ -1523,7 +1925,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350189",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/f1/3e/6ff13e77-b71d-f092-aeaa-5dbd6225633f/mzaf_4305570683878585478.plus.aac.p.m4a",
+  "appleId": 1864079795,
+  "previewVersion": "第10期 Live",
+  "am": "na-qi-fang-xia-xian-chang"
  },
  {
   "id": "100",
@@ -1538,7 +1944,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350188",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/18/4d/f8184d64-72ea-645a-104e-53a7ccb581b6/mzaf_12713053882746588706.plus.aac.p.m4a",
+  "appleId": 1864079796,
+  "previewVersion": "第10期 Live",
+  "am": "na-yi-tian-wo-men-hu-huan-le-shen-ti-xian-chang"
  },
  {
   "id": "101",
@@ -1553,7 +1963,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350185",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/bb/52/c9bb5206-6bf2-078d-65c2-ebf81d9066fc/mzaf_12869047312284236368.plus.aac.p.m4a",
+  "appleId": 1864079797,
+  "previewVersion": "第10期 Live",
+  "am": "ringring-xian-chang"
  },
  {
   "id": "102",
@@ -1568,7 +1982,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350184",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/d1/1a/a4d11af4-d890-6d4d-b400-385fe05ff434/mzaf_6981628459828771629.plus.aac.p.m4a",
+  "appleId": 1864079798,
+  "previewVersion": "第10期 Live",
+  "am": "xiang-qian-xian-chang"
  },
  {
   "id": "103",
@@ -1583,7 +2001,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350187",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/7f/bf/977fbf0e-31a7-a265-9929-792c323cb7de/mzaf_14725890956044658912.plus.aac.p.m4a",
+  "appleId": 1864079799,
+  "previewVersion": "第10期 Live",
+  "am": "what-do-you-want-xian-chang"
  },
  {
   "id": "104",
@@ -1598,7 +2020,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350190",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/d7/f2/b2d7f20c-a793-0465-4640-f318dc7419e9/mzaf_7046191648892495446.plus.aac.p.m4a",
+  "appleId": 1864079800,
+  "previewVersion": "第10期 Live",
+  "am": "fight-xian-chang"
  },
  {
   "id": "105",
@@ -1613,7 +2039,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350191",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/93/d6/e993d63a-aaaa-532e-177e-272e4312f1cb/mzaf_11420297410157008756.plus.aac.p.m4a",
+  "appleId": 1864079801,
+  "previewVersion": "第10期 Live",
+  "am": "shan-ding-dong-ren-yu-ye-hang-chuan-xian-chang"
  },
  {
   "id": "106",
@@ -1628,7 +2058,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350186",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/0f/4d/6b0f4dea-1c26-e0a1-6c1e-aaa774bd3f71/mzaf_1066876195098492323.plus.aac.p.m4a",
+  "appleId": 1864079802,
+  "previewVersion": "第10期 Live",
+  "am": "liu-lang-xian-chang"
  },
  {
   "id": "107",
@@ -1643,7 +2077,11 @@
   "track": 1,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350173",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/03/bf/2e03bf4c-d59a-d9ea-355b-46656930c934/mzaf_16269810036728631521.plus.aac.p.m4a",
+  "appleId": 1864123987,
+  "previewVersion": "第11期 Live",
+  "am": "new-generation-xian-chang"
  },
  {
   "id": "108",
@@ -1658,7 +2096,11 @@
   "track": 2,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350171",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/ff/4c/edff4c79-f9ba-3506-f4d8-f498874a36d5/mzaf_5050643723935100108.plus.aac.p.m4a",
+  "appleId": 1864123990,
+  "previewVersion": "第11期 Live",
+  "am": "gei-shuo-chang-xin-shi-dai-can-sai-xuan-shou-de-yi-feng-jian-yi-xin-xian-ch"
  },
  {
   "id": "109",
@@ -1673,7 +2115,11 @@
   "track": 3,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350170",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/59/c1/9159c1ea-b3b5-c4fa-9c17-e564b2f84278/mzaf_16786690855132134098.plus.aac.p.m4a",
+  "appleId": 1864123991,
+  "previewVersion": "第11期 Live",
+  "am": "shi-jie-yi-tong-wen-wo-xian-chang"
  },
  {
   "id": "110",
@@ -1688,7 +2134,11 @@
   "track": 4,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350172",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/92/4d/31924d31-3315-8292-dcf6-490c4aedb5af/mzaf_18363728214497272061.plus.aac.p.m4a",
+  "appleId": 1864123992,
+  "previewVersion": "第11期 Live",
+  "am": "mei-du-sha-zhuang-yuan-xian-chang"
  },
  {
   "id": "111",
@@ -1703,7 +2153,11 @@
   "track": 5,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350174",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/88/12/c88812d6-37b4-e34f-34c2-760e0742f65e/mzaf_11823513908398943669.plus.aac.p.m4a",
+  "appleId": 1864123993,
+  "previewVersion": "第11期 Live",
+  "am": "yun-yun-zhong-sheng-xian-chang"
  },
  {
   "id": "112",
@@ -1718,7 +2172,11 @@
   "track": 6,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350175",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/5e/05/f35e050a-7491-eec8-3697-e9aeb1df340f/mzaf_3621568824637649353.plus.aac.p.m4a",
+  "appleId": 1864123994,
+  "previewVersion": "第11期 Live",
+  "am": "fan-lao-hai-tong-xian-chang"
  },
  {
   "id": "113",
@@ -1733,7 +2191,11 @@
   "track": 7,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350176",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/db/26/c6db2670-d041-5080-4895-d99eb20263c9/mzaf_14063428465833247541.plus.aac.p.m4a",
+  "appleId": 1864123995,
+  "previewVersion": "第11期 Live",
+  "am": "shi-wan-kuai-xian-chang"
  },
  {
   "id": "114",
@@ -1748,7 +2210,11 @@
   "track": 8,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350177",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/31/fd/fb31fd14-711b-991b-2d83-bfc11995e38a/mzaf_3363944541289586561.plus.aac.p.m4a",
+  "appleId": 1864123996,
+  "previewVersion": "第11期 Live",
+  "am": "what-is-rap-xian-chang"
  },
  {
   "id": "116",
@@ -1763,7 +2229,11 @@
   "track": 9,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350179",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/22/0b/b5220b30-5cea-fd05-7ee2-91fb611ee098/mzaf_4792938673735768226.plus.aac.p.m4a",
+  "appleId": 1864123997,
+  "previewVersion": "第11期 Live",
+  "am": "fei-ben-xiang-ni-xian-chang"
  },
  {
   "id": "117",
@@ -1778,7 +2248,11 @@
   "track": 10,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350180",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/58/04/ce580485-a946-e41e-af32-ea6b71737c68/mzaf_4202763529022973478.plus.aac.p.m4a",
+  "appleId": 1864123998,
+  "previewVersion": "第11期 Live",
+  "am": "zhen-tou-li-de-meng-xian-chang"
  },
  {
   "id": "115",
@@ -1793,7 +2267,11 @@
   "track": 11,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350178",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/0b/f0/9d0bf095-ddb8-e32b-f242-906dd51cb9d5/mzaf_383866595352955348.plus.aac.p.m4a",
+  "appleId": 1864123999,
+  "previewVersion": "第11期 Live",
+  "am": "dou-shi-wo-xian-chang"
  },
  {
   "id": "120",
@@ -1808,7 +2286,11 @@
   "track": 12,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep355225",
   "audioStatus": "地区版权受限",
-  "fee": 1
+  "fee": 1,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/06/01/71060145-8c49-d1c9-896f-c12e687ff727/mzaf_13928880198165653231.plus.aac.p.m4a",
+  "appleId": 1864124000,
+  "previewVersion": "第11期 Live",
+  "am": "sheng-ming-shi-xian-chang"
  },
  {
   "id": "119",
@@ -1823,7 +2305,10 @@
   "track": 13,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350182",
   "audioStatus": "地区版权受限",
-  "fee": 0
+  "fee": 0,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/1a/4b/231a4b84-1907-83d1-31c7-c48939337dd9/mzaf_16794219874879763805.plus.aac.p.m4a",
+  "appleId": 1864084005,
+  "previewVersion": "Live 单曲"
  },
  {
   "id": "118",
@@ -1838,7 +2323,10 @@
   "track": 14,
   "sourceUrl": "https://www.bilibili.com/bangumi/play/ep350181",
   "audioStatus": "地区版权受限",
-  "fee": 0
+  "fee": 0,
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/7d/0c/a17d0c38-18cf-a76f-5f0b-a2e323a22f07/mzaf_11132847317073608245.plus.aac.p.m4a",
+  "appleId": 1864084092,
+  "previewVersion": "Live 单曲"
  },
  {
   "id": "121",
@@ -1851,6 +2339,9 @@
   "neteaseId": null,
   "neteaseUrl": null,
   "audioStatus": "待核实",
-  "note": "网易云合作单曲未标注节目 Live，另有非官方上传，均不计入匹配。"
+  "note": "网易云合作单曲未标注节目 Live，另有非官方上传，均不计入匹配。",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/f6/78/d5f678f7-c859-a337-471f-71390e1f13f5/mzaf_11021447071177736101.plus.aac.p.m4a",
+  "appleId": 1861668252,
+  "previewVersion": "李宇春 × MC HotDog · 合作单曲，非现场"
  }
 ]
