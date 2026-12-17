@@ -20,16 +20,25 @@ summary{cursor:pointer;font-weight:700;padding:13px 8px;border-bottom:1px solid 
 #ghost{position:fixed;pointer-events:none;background:#cefc58;color:#111;border-radius:6px;padding:8px;z-index:5;max-width:210px}
 #quick{position:fixed;bottom:8px;left:2%;width:96%;display:flex;z-index:4;gap:4px}#quick:empty{display:none}#quick div{flex:1;padding:15px 0;text-align:center;color:black;font-size:13px;font-weight:bold;border-radius:8px}
 @media(max-width:560px){nav input{flex-basis:100%}nav button{font-size:13px;padding:7px}body{padding-top:14px}.grid{gap:6px}.tools{font-size:14px}}
+
+#dock{position:fixed;bottom:0;left:0;right:0;z-index:3;margin:auto;max-width:850px;background:#202129;border-top:2px solid #cefc58;box-shadow:0 -8px 28px #0007;padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
+#now{display:block;color:#cefc58;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:0;padding:2px;background:none;min-height:0}
+#close{float:right;margin-left:10px}
+#hint{display:block;margin:1px 0 5px}
+audio,iframe{width:100%;border:none;vertical-align:middle}
+audio{height:44px}iframe{height:170px}
+.tools button{cursor:pointer}
 </style>
 <header><div><strong>RAP FOR YOUTH　/　2020</strong><h1>说唱新世代 <em>从夯到拉</em></h1></div><div id="status" aria-live="polite">曲库加载中…</div></header>
 <progress id="meter" value="0"></progress>
 <nav><input type="search" id="q" placeholder="搜歌名或歌手" aria-label="搜歌名或歌手"><button id="save">保存</button><button id="imp">导入</button><button id="exp">导出 JSON</button><button id="png">排名图片</button><button id="reset">清空</button></nav>
 <input hidden type="file" id="file" accept=".json,application/json">
-<p id="msg">拖动卡片顶部的 ⠿ 排序，或点下拉框评级。排名自动保存在本机。</p>
+<p id="msg">点 ▶ 试听直接播放，按住 ⠿ 拖动排序。排名自动保存在本机。</p>
 <section id="board"></section>
 <h2>待评级曲库 <em id="left"></em></h2>
-<p id="info"></p><details><summary>查看未匹配曲目及原因</summary><div id="missing"></div></details>
+<p id="info"></p><details><summary>查看 3 首替代版本</summary><div id="missing"></div></details>
 <section id="pool" data-tier="待评级"></section><div id="quick"></div><div hidden id="ghost"></div>
+<aside id="dock" hidden><button id="close">关闭</button><a id="now" target="_blank" rel="noopener"></a><small id="hint" aria-live="polite"></small><audio id="sound" controls preload="none"></audio><div id="embed"></div></aside>
 <script>
 const $=id=>document.getElementById(id), tiers=['夯','顶级','人上人','NPC','拉完了'], pool='待评级',colors=['#ff776b','#ffab66','#ffdb75','#a7deb7','#9bbcff','#eee'],key='rap-tier-v2'
 let songs,byId,rank,closed=new Set(),drag
@@ -51,18 +60,59 @@ function move(id,t,target,after){
  if(row){let i=row.indexOf(target);row.splice(i<0?row.length:i+Number(after),0,id)}
  save();render()
 }
+const audio=$('sound'),dock=$('dock')
+let current=null
+function syncButtons(){
+ document.querySelectorAll('.listen').forEach(b=>{
+ let active=b.closest('article').dataset.id===current?.id
+ b.textContent=active&&!audio.paused?'Ⅱ 暂停':'▶ 试听'
+ })
+}
+function dismiss(){
+ current=null;audio.pause();audio.removeAttribute('src');audio.load()
+ $('embed').replaceChildren();dock.hidden=true;document.body.style.paddingBottom='';syncButtons()
+}
+function showTrack(s){
+ dock.hidden=false
+ $('now').textContent=s.title+' · '+s.previewVersion
+ $('now').href='https://music.apple.com/us/song/'+s.appleId
+ $('hint').textContent=''
+}
+function preview(s){
+ if(current===s&&!audio.paused){audio.pause();return}
+ if(current!==s){
+ dismiss();current=s;showTrack(s);audio.hidden=false
+ audio.src=s.preview
+ document.body.style.paddingBottom='195px'
+ }
+ $('hint').textContent='正在加载 Apple Music 试听…'
+ audio.play().catch(e=>{if(current===s&&e.name!=='AbortError')$('hint').textContent='加载失败，点试听重试或打开 Apple Music'})
+}
+audio.onplaying=()=>{$('hint').textContent='Apple Music · 约 30 秒试听';syncButtons()}
+audio.onpause=()=>{if(current)$('hint').textContent=audio.ended?'试听结束':'已暂停';syncButtons()}
+audio.onended=()=>{$('hint').textContent='试听结束';syncButtons()}
+audio.onwaiting=()=>{if(current)$('hint').textContent='缓冲中…'}
+$('close').onclick=dismiss
+function full(s){
+ dismiss();showTrack(s);audio.hidden=true
+ $('hint').textContent='点击下方 Audiomack 播放键 · 可用性由平台决定'
+ let f=el('iframe',$('embed'));f.title=s.title;f.allow='autoplay; encrypted-media'
+ f.src='https://audiomack.com/embed/song/shang-hai-kuan-yu-shu-ma-ke-ji-you-xian-gong-si/'+s.am
+ document.body.style.paddingBottom='275px'
+}
 function card(s,z,t){
  let c=el('article',z);c.dataset.id=s.id
  let m=el('div',c,'第'+s.episode+'期 · '+s.stage,'meta');el('b',m,'⠿')
  m.onpointerdown=e=>start(e,s);m.oncontextmenu=e=>e.preventDefault()
  el('h3',c,s.title);el('div',c,s.artist,'artist')
  let bar=el('div',c,'','tools')
- if(s.neteaseId){let a=el('a',bar,'▶ 网易云','listen');a.href=s.neteaseUrl;a.target='_blank';a.rel='noopener'}
- else el('span',bar,'音源待核实')
+ el('button',bar,'▶ 试听','listen').onclick=()=>preview(s)
+ if(s.am)el('button',bar,'长版').onclick=()=>full(s)
  let sel=el('select',bar);sel.setAttribute('aria-label',s.title+' 评级')
  for(let v of [pool,...tiers])sel.add(new Option(v,v))
  sel.value=t;sel.onchange=()=>move(s.id,sel.value)
- if(s.neteaseId)el('small',c,s.audioStatus+(s.fee===1?' · VIP 标记':''))
+ el('small',c,s.previewVersion+' · Apple Music 试听')
+ if(current===s&&!audio.paused)bar.firstChild.textContent='Ⅱ 暂停'
 }
 function render(){
  const ids=new Set(rank.flat()),q=$('q').value.trim().toLowerCase(),matches=s=>(s.title+s.artist).toLowerCase().includes(q)
@@ -148,13 +198,13 @@ function poster(){
  canvas.toBlob(blob=>download(blob,'说唱新世代排名.png'))
 }
 async function init(){
- let res=await fetch('./songs.json');if(!res.ok)throw Error()
+ let res=await fetch('./songs.json?v=78cfb57');if(!res.ok)throw Error()
  songs=await res.json();byId=new Map(songs.map(s=>[s.id,s]))
  try{rank=decode(JSON.parse(localStorage.getItem(key)??localStorage.getItem('rap-tier-v1')??'{}'))}
  catch{rank=tiers.map(()=>[]);$('msg').textContent='旧存档无法读取，请先导入备份。'}
  let missing=songs.filter(s=>!s.neteaseId)
- $('info').textContent='已核对 '+(songs.length-missing.length)+' 条网易云节目单曲。点「网易云」打开单曲页。地区限制为核验时的结果，实际播放以当地账号为准。含 1 段非竞演合唱。'
- missing.forEach(s=>el('p',$('missing'),'第'+s.episode+'期《'+s.title+'》 · '+s.artist+'　'+s.note))
+ $('info').textContent='点试听直接播放约 30 秒，拖动进度条可回听。长版需再点 Audiomack 播放键。下方标有代听的曲目使用其他版本。'
+ missing.forEach(s=>el('p',$('missing'),'第'+s.episode+'期《'+s.title+'》 · '+s.previewVersion))
  $('q').oninput=render;$('save').onclick=save;$('png').onclick=poster
  $('exp').onclick=()=>download(new Blob([backup()],{type:'application/json'}),'rap-ranking.json')
  $('imp').onclick=()=>$('file').click()
